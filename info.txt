@@ -1,4 +1,7 @@
 Nombre: Ángeles Mailen.
 Apellido: Rodas Guassardi.
 DNI: 46707832.
+Materia: Laboratorio en Computación.
+Profesor: Eduardo de Lima.
+Horario: 8:00 a 10:00
 
